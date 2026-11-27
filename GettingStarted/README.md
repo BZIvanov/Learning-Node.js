@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-Make sure Node.js is installed on your system. You can check by running:
+This repo recommends Node.js 22 or higher. Check your installed version with this command.
 
 ```bash
 node -v
@@ -23,38 +23,47 @@ To start the REPL, simply run:
 node
 ```
 
-We can provide unlimited commands and they will be executed.
+At the `>` prompt, type `2 + 3` and press Enter. The REPL prints `5` and gives you a new prompt. Type `.exit` to return to your terminal.
 
 ## Running a JavaScript file
 
 Let's create a simple file and run it using Node.js.
 
-**Step 1: Create a file**
+**Step 1. Create a file**
 
-Create a file named `app.js` with this content:
+Create a new folder for this exercise and save the following code as `app.js`.
 
 ```js
 console.log("Hello from app.js");
 ```
 
-**Step 2: Run the file**
+**Step 2. Run the file**
 
-Open your terminal and run:
+Open your terminal in the folder containing `app.js` and run this command.
 
 ```bash
 node app.js
 ```
 
-## Global Objects
+You should see `Hello from app.js` in your terminal.
 
-Node.js provides several global objects that you can use anywhere in your code without importing them:
+## Try it with a command-line argument
 
-- **`global`** – Similar to `window` in the browser. Defines global scope.
-- **`process`** – Gives access to the current Node.js process (e.g., `process.argv`, `process.env`).
-- **`module`** – Metadata about the current module (e.g., `module.exports` to export functionality).
-- **`__dirname`** and **`__filename`** – Represent the path of the current directory and file.
-- **`console`** – Used for logging, like `console.log()` or `console.error()`.
+Replace the contents of `app.js` with this version.
 
-These globals are always available, but it's good practice to know when and why you're using them.
+```js
+const name = process.argv[2] ?? "world";
+console.log(`Hello, ${name}!`);
+```
 
-You can read more in the [official Node.js docs](https://nodejs.org/api/globals.html).
+```bash
+node app.js Ada
+```
+
+You should see `Hello, Ada!`. The first two entries in `process.argv` are the paths to Node.js and your script. The first argument you pass to the script is at index `2`. What do you expect to see if you run `node app.js` without `Ada`? Run it to check your prediction. [Node.js documentation for `process.argv`](https://nodejs.org/docs/latest-v22.x/api/process.html#processargv)
+
+## Global objects and module variables
+
+Global objects such as `process` and `console` are available in both CommonJS and ECMAScript modules. Use `process` to read command-line arguments or environment variables, and `console` to print messages.
+
+Node.js also provides variables within each CommonJS module. For example, `module.exports` controls what the module exports, `__dirname` is the path to the module's directory, and `__filename` is the path to the module file. [Node.js documentation for global objects](https://nodejs.org/api/globals.html)
