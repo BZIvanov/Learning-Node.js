@@ -13,11 +13,11 @@ Help learners understand Node.js and its applications through short explanations
 - Start with what the learner will do and why it matters. Define unfamiliar terms before using them, and build from a small example to a realistic use case when the topic benefits from both.
 - Give learners enough to run the example on their own. Include the working directory, prerequisites, commands, and what they should see. For demos that start a server or write files, explain how to stop the server or identify where the output goes.
 - When it helps teach the concept, add a short experiment that changes one thing and asks the learner to predict the result.
-- Check version-sensitive claims against the relevant official Node.js or library documentation. Use relative links for material within this repo. Keep explanations and runnable code in sync.
+- Check version-sensitive claims against the relevant official Node.js or library documentation. Link to the Node.js 26.x API reference for core APIs and use relative links for material within this repo. Keep explanations and runnable code in sync.
 
 ## Writing demos
 
-- Use Node.js 22 as the baseline, in line with the root README. State the minimum version or platform where a demo needs something more specific. Label shell-specific commands when they are required.
+- Use Node.js 26.x for examples and verification. State any demo-specific Node.js version or platform requirements. Label shell-specific commands when they are required.
 - Prefer built-in modules for core Node.js concepts and use the `node:` prefix in new examples. Match the surrounding module system and style in existing demos. For new demos, make the CommonJS or ESM setup clear when it affects how learners run the code.
 - Keep dependencies local to the demo. Use external packages or services when they serve the lesson. Document any required configuration and use placeholders for credentials.
 - Make errors and resource cleanup visible where they matter to the example. Explain intentional pitfalls next to the code and show the usual approach when the lesson calls for it.

@@ -90,4 +90,4 @@ For the letter _s_ the Unicode character number is 115 which is 0111 0011 in bin
 
 ## Official docs
 
-Read [here](https://nodejs.org/docs/latest/api/buffer.html) for more info for Node.js buffers.
+Read the [Node.js Buffer documentation](https://nodejs.org/download/release/latest-v26.x/docs/api/buffer.html) for more details.

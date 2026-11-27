@@ -2,11 +2,13 @@
 
 ## Prerequisites
 
-This repo recommends Node.js 22 or higher. Check your installed version with this command.
+Install Node.js 26.x to follow this repo. Check your installed version with this command.
 
 ```bash
 node -v
 ```
+
+The version should start with `v26.`.
 
 ## Using the Node.js REPL
 
@@ -60,10 +62,10 @@ console.log(`Hello, ${name}!`);
 node app.js Ada
 ```
 
-You should see `Hello, Ada!`. The first two entries in `process.argv` are the paths to Node.js and your script. The first argument you pass to the script is at index `2`. What do you expect to see if you run `node app.js` without `Ada`? Run it to check your prediction. [Node.js documentation for `process.argv`](https://nodejs.org/docs/latest-v22.x/api/process.html#processargv)
+You should see `Hello, Ada!`. The first two entries in `process.argv` are the paths to Node.js and your script. The first argument you pass to the script is at index `2`. What do you expect to see if you run `node app.js` without `Ada`? Run it to check your prediction. [Node.js documentation for `process.argv`](https://nodejs.org/download/release/latest-v26.x/docs/api/process.html#processargv)
 
 ## Global objects and module variables
 
 Global objects such as `process` and `console` are available in both CommonJS and ECMAScript modules. Use `process` to read command-line arguments or environment variables, and `console` to print messages.
 
-Node.js also provides variables within each CommonJS module. For example, `module.exports` controls what the module exports, `__dirname` is the path to the module's directory, and `__filename` is the path to the module file. [Node.js documentation for global objects](https://nodejs.org/api/globals.html)
+Node.js also provides variables within each CommonJS module. For example, `module.exports` controls what the module exports, `__dirname` is the path to the module's directory, and `__filename` is the path to the module file. [Node.js documentation for global objects](https://nodejs.org/download/release/latest-v26.x/docs/api/globals.html)

@@ -2,7 +2,7 @@
 
 **Node.js** is asynchronous event driven javascript runtime.
 
-Recommended version of Node.js for this repo is 22 or higher.
+Use Node.js 26.x to follow the lessons and run the demos in this repo. [Download Node.js 26.x](https://nodejs.org/download/release/latest-v26.x/)
 
 ## Cheat-sheets
 

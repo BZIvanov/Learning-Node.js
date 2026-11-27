@@ -123,4 +123,4 @@ Hint: You can step through `require()` in a debugger to see how Node checks its 
 
 ## Docs
 
-Read [here](https://nodejs.org/api/modules.html) for the official docs.
+Read the [Node.js CommonJS modules documentation](https://nodejs.org/download/release/v26.13.1/docs/api/modules.html) for more details.
