@@ -121,6 +121,10 @@ This improves performance, avoids redundant execution, and allows you to share s
 
 Hint: You can step through `require()` in a debugger to see how Node checks its internal module cache.
 
+## In practice
+
+A checkout route and a scheduled invoice job can import the same pricing function. Quantity rules and discounts then have one implementation, and tests can call the function directly with a cart and check the total.
+
 ## Review questions
 
 - How does assigning to `exports` differ from assigning to `module.exports`?

@@ -74,6 +74,10 @@ This means there are 7 processes that are all making progress over time. The ope
 
 Out of these 7 processes, 4 are actually being executed at the exact same time on different CPU cores. For example, if your computer has a quad-core processor, each of these 4 processes could be running on a separate core simultaneously.
 
+## In practice
+
+A reporting API can run a CPU-intensive calculation in JavaScript on a worker thread, leaving the main thread available to handle incoming requests. A pool of reusable workers spreads the startup cost across jobs when many reports are requested. [Node.js worker threads documentation](https://nodejs.org/download/release/latest-v26.x/docs/api/worker_threads.html)
+
 ## Review questions
 
 - When would you use a worker thread, and what overhead comes with starting workers and passing messages? [HTTP worker demo](demos/http-worker/server.js)

@@ -10,7 +10,8 @@ Help learners understand Node.js and its applications through short explanations
 
 ## Writing lessons
 
-- Start with what the learner will do and why it matters. Define unfamiliar terms before using them, and build from a small example to a realistic use case when the topic benefits from both.
+- Start with what the learner will do and why it matters. Define unfamiliar terms before using them.
+- Include an `In practice` example when a topic has a concrete application. Describe the task, how the Node.js feature helps, and what changes for users or operations. Link to an existing demo when it illustrates the same mechanism.
 - Give learners enough to run the example on their own. Include the working directory, prerequisites, commands, and what they should see. For demos that start a server or write files, explain how to stop the server or identify where the output goes.
 - When it helps teach the concept, add a short experiment that changes one thing and asks the learner to predict the result.
 - Check version-sensitive claims against the relevant official Node.js or library documentation. Link to the Node.js 26.x API reference for core APIs and use relative links for material within this repo. Keep explanations and runnable code in sync.

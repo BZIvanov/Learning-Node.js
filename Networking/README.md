@@ -211,6 +211,10 @@ DNS (Domain Name System) translates human-readable domain names (like www.exampl
 
 To speed up the process and reduce load on DNS servers, DNS responses are often cached by the resolver and your device. This means subsequent requests for the same domain can be answered more quickly without querying the DNS servers again.
 
+## In practice
+
+A warehouse scanner can send barcode scans over a TCP connection. TCP keeps bytes in order while the connection is open. The application can acknowledge each scan after saving it, then let the scanner retry unacknowledged scans after reconnecting. A unique ID per scan lets the server recognize a retry whose first attempt was saved.
+
 ## Demo
 
 [TCP chat](demos/chat-tcp-app/README.md) forwards messages between multiple TCP clients. Follow the demo instructions to run the server and clients in separate terminals.

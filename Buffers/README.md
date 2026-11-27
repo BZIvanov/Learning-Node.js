@@ -88,6 +88,10 @@ There are different character sets, but Unicode is the most widely used one toda
 
 For the letter _s_ the Unicode character number is 115 which is 0111 0011 in binary, so a computer for the letter _s_ will store the binary number 0111 0011
 
+## In practice
+
+A photo upload service can hold a chunk of the uploaded file in a `Buffer` and inspect its initial bytes to choose a PNG or JPEG decoder. The decoder can then read the original binary data and validate that the file is well formed.
+
 ## Official docs
 
 Read the [Node.js Buffer documentation](https://nodejs.org/download/release/latest-v26.x/docs/api/buffer.html) for more details.

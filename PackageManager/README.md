@@ -130,6 +130,10 @@ Here are some useful examples you can run from the terminal in the project root 
 
 > Tip: `npm help` or the [npm CLI docs](https://docs.npmjs.com/cli/v11) provide more commands for viewing metadata, managing cache, auditing vulnerabilities, and more.
 
+## In practice
+
+A team deploying an order API can commit `package-lock.json` and run `npm ci` in its build pipeline. The lockfile gives each build the same dependency versions, and the `test` script in `package.json` gives developers and CI the same command to run the suite. [npm ci documentation](https://docs.npmjs.com/cli/v11/commands/npm-ci/)
+
 ## Content of this section
 
 - **pre-post-commands**

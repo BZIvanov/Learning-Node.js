@@ -10,6 +10,10 @@ Node.js provides a powerful foundation, but many developers use frameworks to bu
 
 Check out [Nest.js repository](https://github.com/BZIvanov/Learning-NestJS) for learning materials for Nest.js.
 
+## In practice
+
+An Express order API can run shared authentication and JSON parsing middleware before its route handlers, then use one error handler to format failures. The routes can focus on creating or retrieving orders while the API returns errors in a consistent format.
+
 ## Content of this section
 
 - **basic-server**

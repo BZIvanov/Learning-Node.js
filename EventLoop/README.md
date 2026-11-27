@@ -71,6 +71,10 @@ The control flow function does the following things:
 - limit concurrency
 - calls the next step in the program
 
+## In practice
+
+While a storefront request awaits a database response, the event loop can run callbacks for other requests. A long synchronous calculation in one request handler keeps the JavaScript thread busy and delays callbacks for unrelated requests, which can make the whole API feel slow.
+
 ## Review questions
 
 - How can a long-running callback delay other requests, even when the server uses asynchronous I/O?

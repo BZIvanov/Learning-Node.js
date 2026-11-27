@@ -121,6 +121,18 @@ Similar to writable and duplex streams, if you write a large chunk of data, it c
 - **Methods**: Key methods include `write()`, `end()`, `push()`, `pipe()` and `_transform()` for the transformation logic.
 - **Properties**: Properties like `writableHighWaterMark` and `readableHighWaterMark` control the buffer sizes for writing and reading, respectively.
 
+## In practice
+
+### Serving video
+
+When a viewer opens a stored video, a Node.js server can pipe `fs.createReadStream()` to the HTTP response. The player can start once it has the metadata and enough video data. If the viewer's connection is slow, backpressure from the response limits how much data the file stream reads ahead. The same HTTP response pattern is illustrated with an HTML file in the [streamed response demo](demos/pipe-response/index.js). See the [Node.js stream documentation](https://nodejs.org/download/release/latest-v26.x/docs/api/stream.html).
+
+When the viewer seeks, the player can request a specific part of the file, such as `Range: bytes=1000000-1999999`. If those offsets fit in the file, the server can read them with `start` and `end`, both inclusive, and send a `206 Partial Content` response with a `Content-Range` header. This lets the player fetch bytes near the new playback position. [Node.js file streams](https://nodejs.org/download/release/latest-v26.x/docs/api/fs.html#fscreatereadstreampath-options) and [HTTP range requests](https://www.rfc-editor.org/rfc/rfc9110.html#section-14.2).
+
+### Importing large CSV files
+
+An inventory importer can read a supplier's CSV as a stream, validate rows as the parser emits them, and send batches to the database. Awaiting each batch write before consuming more rows keeps memory use tied to the batch size and stream buffers. [CSV parsing demo](demos/pipe-csv/index.js)
+
 ## Demo
 
 [File stream backpressure](demos/read-write-file/README.md) copies a file by pausing and resuming the readable stream. Follow the demo instructions to create `input.txt`, then run `node index.js` from the demo directory.

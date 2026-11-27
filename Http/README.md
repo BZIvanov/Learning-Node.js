@@ -90,6 +90,10 @@ Postman is a versatile tool that simplifies API development and testing. Its use
 - give it a name and description and click _Create_
 - in the collection we create additional folders and give them description as well. It is good for separating our requests based on what they serve
 
+## In practice
+
+A storefront can expose `GET /products` to load the catalog and `POST /orders` to place an order. Returning `201 Created` after saving the order gives the frontend a clear success signal. A `400 Bad Request` for missing fields lets the frontend display a correction before the customer tries again.
+
 ## Demo
 
 The [HTTP product catalog](demos/basic-products-app/README.md) routes requests, serves static files, and handles form submissions with `node:http`. Run `node index.js` from the demo directory and open `http://localhost:3000`. Press Ctrl+C to stop the server.

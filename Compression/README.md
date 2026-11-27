@@ -48,3 +48,7 @@ In this text, the word _green_ appears three times. Instead of storing the word 
 For example, the first occurrence of the word _green_ starts at position 14 and has a length of 5 characters. When we encounter _green_ later in the text, instead of storing the word again, we can store a reference to its first occurrence like this: `[14,5]`. This reference tells us to "go back to position 14 and copy the next 5 characters," effectively reconstructing the word _green_ without needing to store it multiple times.
 
 By using such references, the LZ77 algorithm can significantly reduce the amount of data needed to represent repetitive content, making it a powerful tool for data compression. This technique is commonly used in formats like ZIP and PNG.
+
+## In practice
+
+A catalog endpoint can gzip a large JSON response when the client advertises gzip in `Accept-Encoding`, then label the response with `Content-Encoding: gzip`. The client receives fewer bytes on a slow connection, while the server spends CPU time compressing the response.

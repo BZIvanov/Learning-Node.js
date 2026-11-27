@@ -195,3 +195,7 @@ With the above command and the js file, we will get the following result:
 ```
 GOT DATA: SOME TEXT
 ```
+
+## In practice
+
+A media service can start FFmpeg with `child_process.spawn()` when a user uploads a video. Node.js can read progress from the child process's stderr and use its exit status to decide whether to publish the converted video or mark the job as failed. [Child processes](Child-process/README.md)

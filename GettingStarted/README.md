@@ -71,3 +71,7 @@ You should see `Hello, Ada!`. The first two entries in `process.argv` are the pa
 Global objects such as `process` and `console` are available in both CommonJS and ECMAScript modules. Use `process` to read command-line arguments or environment variables, and `console` to print messages.
 
 Node.js also provides variables within each CommonJS module. For example, `module.exports` controls what the module exports, `__dirname` is the path to the module's directory, and `__filename` is the path to the module file. [Node.js documentation for global objects](https://nodejs.org/download/release/latest-v26.x/docs/api/globals.html)
+
+## In practice
+
+A support script can take an order ID from `process.argv` and print its current status. The same script can look up any order from a terminal or a scheduled job, with the ID supplied at run time.

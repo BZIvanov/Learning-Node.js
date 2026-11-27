@@ -39,3 +39,7 @@ And follow the below steps:
 
 - Use `--inspect` for normal debugging (starts immediately)
 - Use `--inspect-brk` if you need to debug the very beginning of app startup (Node will pause on the first line of code until you resume)
+
+## In practice
+
+If checkout shows the wrong total for a discounted order, set a breakpoint where the price is calculated. Inspect the cart and discount values, then use the call stack to trace which request handler passed them in.

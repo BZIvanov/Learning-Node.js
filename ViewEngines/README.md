@@ -17,6 +17,10 @@ In Node.js, view engines make it easier to insert variables and data into HTML p
 - **EJS** – lets you embed JavaScript directly inside HTML
 - **Pug (formerly Jade)** – uses significant whitespace and minimal syntax
 
+## In practice
+
+A product page can fetch the current name, price, and availability in its route handler and pass those values to a Handlebars template. The template renders the HTML using shared layouts and partials, so the catalog and product pages can reuse the same header and navigation.
+
 ## Content of this section
 
 - **shop-hbs-demo** - shop app with Handlebars

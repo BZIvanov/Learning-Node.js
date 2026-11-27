@@ -42,6 +42,10 @@ Socket.IO uses a **custom protocol** that is built on top of:
 | `io.to(room).emit(event, data)`               | Sends an event to all clients in a specific room          |
 | `socket.broadcast.to(room).emit(event, data)` | Sends an event to all clients in a room except the sender |
 
+## In practice
+
+An order-tracking dashboard can subscribe to status changes for an order through a Socket.IO room. When the warehouse marks the order as shipped, the server can emit an update to that room and open dashboards can display it immediately. After reconnecting, the dashboard can fetch the current status to catch up on missed changes. [Socket.IO delivery guarantees](https://socket.io/docs/v4/delivery-guarantees/)
+
 ## Content of this section
 
 - **chat-app-demo** - A minimal real-time chat app built with Express and `Socket.IO`
