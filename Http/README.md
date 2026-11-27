@@ -89,3 +89,11 @@ Postman is a versatile tool that simplifies API development and testing. Its use
 - under the _Collection_ tab (top left on your screen) click _New Collection_
 - give it a name and description and click _Create_
 - in the collection we create additional folders and give them description as well. It is good for separating our requests based on what they serve
+
+## Demo
+
+The [HTTP product catalog](demos/basic-products-app/README.md) routes requests, serves static files, and handles form submissions with `node:http`. Run `node index.js` from the demo directory and open `http://localhost:3000`. Press Ctrl+C to stop the server.
+
+## Review questions
+
+- How does the product catalog decide which handler receives a request? [HTTP product catalog source](demos/basic-products-app/index.js)

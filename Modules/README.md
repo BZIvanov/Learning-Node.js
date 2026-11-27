@@ -121,6 +121,10 @@ This improves performance, avoids redundant execution, and allows you to share s
 
 Hint: You can step through `require()` in a debugger to see how Node checks its internal module cache.
 
+## Review questions
+
+- How does assigning to `exports` differ from assigning to `module.exports`?
+
 ## Docs
 
 Read the [Node.js CommonJS modules documentation](https://nodejs.org/download/release/v26.13.1/docs/api/modules.html) for more details.

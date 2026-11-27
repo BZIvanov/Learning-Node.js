@@ -210,3 +210,7 @@ DNS (Domain Name System) translates human-readable domain names (like www.exampl
 ### Caching
 
 To speed up the process and reduce load on DNS servers, DNS responses are often cached by the resolver and your device. This means subsequent requests for the same domain can be answered more quickly without querying the DNS servers again.
+
+## Demo
+
+[TCP chat](demos/chat-tcp-app/README.md) forwards messages between multiple TCP clients. Follow the demo instructions to run the server and clients in separate terminals.

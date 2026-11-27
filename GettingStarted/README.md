@@ -1,5 +1,7 @@
 # Getting started
 
+Node.js is a JavaScript runtime designed for asynchronous, event-driven execution.
+
 ## Prerequisites
 
 Install Node.js 26.x to follow this repo. Check your installed version with this command.

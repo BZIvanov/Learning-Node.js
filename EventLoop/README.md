@@ -70,3 +70,7 @@ The control flow function does the following things:
 - collect data
 - limit concurrency
 - calls the next step in the program
+
+## Review questions
+
+- How can a long-running callback delay other requests, even when the server uses asynchronous I/O?

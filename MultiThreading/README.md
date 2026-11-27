@@ -73,3 +73,7 @@ Let's say we have 7 Processes Running Concurrently and 4 Running in Parallel.
 This means there are 7 processes that are all making progress over time. The operating system is managing these processes in such a way that each one gets a turn to use the CPU. However, they aren't all necessarily running at the exact same moment. The OS rapidly switches between them, creating the effect that they are running at the same time.
 
 Out of these 7 processes, 4 are actually being executed at the exact same time on different CPU cores. For example, if your computer has a quad-core processor, each of these 4 processes could be running on a separate core simultaneously.
+
+## Review questions
+
+- When would you use a worker thread, and what overhead comes with starting workers and passing messages? [HTTP worker demo](demos/http-worker/server.js)

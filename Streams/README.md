@@ -120,3 +120,11 @@ Similar to writable and duplex streams, if you write a large chunk of data, it c
 - **Events**: Transform streams emit `data`, `end`, `drain`, `finish` and `error` events among others.
 - **Methods**: Key methods include `write()`, `end()`, `push()`, `pipe()` and `_transform()` for the transformation logic.
 - **Properties**: Properties like `writableHighWaterMark` and `readableHighWaterMark` control the buffer sizes for writing and reading, respectively.
+
+## Demo
+
+[File stream backpressure](demos/read-write-file/README.md) copies a file by pausing and resuming the readable stream. Follow the demo instructions to create `input.txt`, then run `node index.js` from the demo directory.
+
+## Review questions
+
+- What does it mean when `writable.write()` returns `false`, and when can writes resume?
